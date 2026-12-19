@@ -31,13 +31,13 @@ Open `index.html` in a browser. Tests (Node 20+): `node test.mjs`
 
 ## Test results (19 December 2026)
 - `node test.mjs`: 6 passed, 0 failed (Node 24.20.0).
-- Headless Edge: export, re-open with the right passphrase and refusal of a wrong one worked.
+- In a Chromium browser over localhost: export, re-open with the right passphrase and refusal of a wrong one worked.
 
 ## Limitations
 - A demonstration: the list is not saved and is reset on reload.
 - Secret detection is pattern based and will miss some secrets.
 - Protection depends on the strength of the passphrase. No independent security review.
-- Only checked in Microsoft Edge (Chromium).
+- Only checked in Chromium-based browsers.
 
 ## Our contribution
 A reduced demonstration derived from the safety functions of an internal MyWebgenix tool. The commercial parts of that tool are not included. All data is invented. Developed with AI assistance (Claude Code), directed, reviewed and tested by Dimitris Panagos.
