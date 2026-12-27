@@ -44,3 +44,6 @@ A reduced demonstration derived from the safety functions of an internal MyWebge
 
 ## Licence
 All rights reserved. See [LICENSE](LICENSE).
+
+## Contact
+Questions about this sample, or a similar small task: mywebgenix@gmail.com
